@@ -1,5 +1,4 @@
 const WORDS = [
-	"peony",
 	"worth",
 	"sauce",
 	"dorky",
