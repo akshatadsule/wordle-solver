@@ -1,6 +1,4 @@
 const WORDS = [
-	"worth",
-	"sauce",
 	"dorky",
 	"radar",
 	"fight",
