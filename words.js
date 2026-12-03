@@ -1,5 +1,4 @@
 const WORDS = [
-	"dorky",
 	"radar",
 	"fight",
 	"cress",
@@ -45,4 +44,11 @@ const WORDS = [
 	"aspen",
 	"kitty",
 	"rosin",
+	"adder",
+	"stoop",
+	"bogus",
+	"pushy",
+	"staff",
+	"pulse",
+	"mangy",
 ];
