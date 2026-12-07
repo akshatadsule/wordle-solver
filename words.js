@@ -1,5 +1,4 @@
 const WORDS = [
-	"rally",
 	"diode",
 	"smoky",
 	"quiet",
