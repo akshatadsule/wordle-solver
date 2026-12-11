@@ -1,6 +1,4 @@
 const WORDS = [
-	"quiet",
-	"sappy",
 	"zilch",
 	"agave",
 	"remap",
@@ -45,4 +43,12 @@ const WORDS = [
 	"staff",
 	"pulse",
 	"mangy",
+	"tuner",
+	"chomp",
+	"quaff",
+	"misty",
+	"swear",
+	"deign",
+	"labor",
+	"decaf",
 ];
