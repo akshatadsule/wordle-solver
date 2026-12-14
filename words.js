@@ -1,5 +1,4 @@
 const WORDS = [
-	"remap",
 	"vista",
 	"afire",
 	"layup",
