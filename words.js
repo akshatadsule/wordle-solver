@@ -1,5 +1,4 @@
 const WORDS = [
-	"layup",
 	"vroom",
 	"tread",
 	"stuck",
@@ -46,4 +45,12 @@ const WORDS = [
 	"deign",
 	"labor",
 	"decaf",
+	"olive",
+	"sixty",
+	"razor",
+	"rogue",
+	"snoot",
+	"satyr",
+	"julep",
+	"stave",
 ];
