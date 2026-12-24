@@ -1,5 +1,4 @@
 const WORDS = [
-	"hedge",
 	"abode",
 	"swift",
 	"react",
