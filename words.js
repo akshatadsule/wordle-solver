@@ -1,5 +1,4 @@
 const WORDS = [
-	"guilt",
 	"sleet",
 	"imply",
 	"timid",
